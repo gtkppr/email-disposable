@@ -13,7 +13,7 @@
     "disposable.json",
     "disposable.txt"
   ],
-  "version": "1.0.175",
+  "version": "1.0.176",
   "devDependencies": {
     "p-limit": "^7.2.0"
   },
